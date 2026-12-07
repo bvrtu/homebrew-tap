@@ -1,6 +1,6 @@
 cask "bartu" do
-  version "1.2.0"
-  sha256 "4f49b93cc049c224ccc8d8a3e48025760e14c2ca97b865be9f11e3564baf9227"
+  version "1.3.0"
+  sha256 "d89b308eb67bea49085199867c5acd544c5b9619586d14efe6367e6b135f3eec"
 
   url "https://github.com/bvrtu/bartu/releases/download/v#{version}/Bartu-#{version}.dmg"
   name "Bartu"
